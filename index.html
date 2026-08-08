@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centraal Register Verloren Voorwerpen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page"><section class="card">
+<header class="header">
+<div class="logo">CRV</div>
+<div><p class="eyebrow">CENTRAAL REGISTER</p><h1>Verloren Voorwerpen</h1></div>
+</header>
+<div class="intro"><h2>Eigenaar zoeken</h2><p>Heeft u een verloren voorwerp gevonden? Zoek de eigenaar in ons register.</p></div>
+<form id="searchForm" autocomplete="off">
+<label for="name">Naam eigenaar</label>
+<div class="search-row">
+<input id="name" type="text" placeholder="Voer een naam in..." required>
+<button type="submit">Dossier opzoeken</button>
+</div>
+</form>
+<div id="message" class="message" aria-live="polite"></div>
+<section id="result" class="result hidden">
+<div class="status">✓ DOSSIER GEVONDEN</div>
+<h2>Olivia Janssen</h2>
+<dl>
+<div><dt>Status</dt><dd>Eigenaar geïdentificeerd</dd></div>
+<div><dt>Voorwerp</dt><dd>Verloren koffer</dd></div>
+<div><dt>Dossiernummer</dt><dd>CRV-1106-5345</dd></div>
+</dl>
+<div class="address-box">
+<p class="label">AFLEVERADRES</p>
+<p class="street">Hoofdstraat ??</p>
+<p>5031 BC Zaandam</p>
+</div>
+<p class="note"><strong>Huisnummer onbekend.</strong><br>Het huisnummer ontbreekt in het dossier. Achterhaal het ontbrekende huisnummer om de koffer bij de juiste persoon af te leveren.</p>
+</section>
+<footer><span>Centraal Register Verloren Voorwerpen</span><span>© 2026</span></footer>
+</section></main>
+<script src="script.js"></script>
+</body>
+</html>
